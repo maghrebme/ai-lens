@@ -5,7 +5,7 @@
 #
 # Refuses unless the pull request is open, targets main, comes from a weekly/
 # branch of this repository, and changes only the timeline data and README.md.
-# It squash-merges at the commit it checked, deletes the branch, and closes any
+# It rebase-merges at the commit it checked, deletes the branch, and closes any
 # older open weekly pull requests (their entries are expected to be included).
 # Uses the maghrebme GitHub account for this command only.
 set -eu
@@ -45,7 +45,9 @@ files=$(echo "$files" | awk '{print $1}' | tr '\n' ' ')
 echo "checked #$n ($head): changes only $files"
 
 # Merge exactly the commit that was checked; GitHub rejects it if the branch moved.
-result=$(api -X PUT "$API/pulls/$n/merge" -d "{\"merge_method\":\"squash\",\"sha\":\"$sha\"}")
+# Rebase (not squash) keeps the pull request commit's own author (maghreb.me or the
+# Actions bot); a squash merge through the API is authored as the account's profile name.
+result=$(api -X PUT "$API/pulls/$n/merge" -d "{\"merge_method\":\"rebase\",\"sha\":\"$sha\"}")
 printf '%s' "$result" | python3 -c 'import json,sys; r=json.load(sys.stdin); print("merged", r.get("sha","")[:7]) if r.get("merged") else sys.exit("merge failed: " + str(r.get("message")))'
 api -X DELETE "$API/git/refs/heads/$head" -o /dev/null
 
