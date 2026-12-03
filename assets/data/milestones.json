@@ -3423,6 +3423,17 @@
   "link": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/"
  },
  {
+  "date": "2026-10-13",
+  "category": "models",
+  "impact": 2,
+  "org": "Fish Audio",
+  "title_en": "Fish Audio releases Drama 3 with open weights",
+  "title_ar": "Fish Audio تطلق Drama 3 بأوزان مفتوحة",
+  "summary_en": "Fish Audio's most emotive text-to-speech model, speaking 83 languages, for audiobooks, audio drama and games. The weights are on Hugging Face under the Fish Audio Community License, free for commercial use below US$500,000 in annual revenue.",
+  "summary_ar": "أكثر نماذج Fish Audio تعبيرًا لتحويل النص إلى كلام، بـ83 لغة، للكتب الصوتية والدراما الإذاعية والألعاب. الأوزان متاحة على Hugging Face برخصة Fish Audio المجتمعية، ومجانية للاستخدام التجاري لمن تقل إيراداته السنوية عن 500 ألف دولار.",
+  "link": "https://fish.audio/blog/fish-audio-drama-3/"
+ },
+ {
   "date": "2026-10-15",
   "category": "models",
   "impact": 3,
@@ -3733,6 +3744,17 @@
   "link": "https://thinkingmachines.ai/news/inkling-2-mini/"
  },
  {
+  "date": "2026-11-24",
+  "category": "models",
+  "impact": 3,
+  "org": "Sand AI",
+  "title_en": "Sand AI releases MAGI-2, a 480B video model with native audio",
+  "title_ar": "Sand AI تطلق MAGI-2، نموذج فيديو بـ480 مليار معامل وصوت أصلي",
+  "summary_en": "A mixture of experts with 480B parameters (~28B active) that generates up to 30 seconds of 1080p video with native audio, including lip-synced dialogue, foley and music. Sand AI says open-source releases and a technical report will follow.",
+  "summary_ar": "نموذج بمعمارية خليط الخبراء بـ480 مليار معامل (نحو 28 مليارًا نشطة) يولّد حتى 30 ثانية من فيديو بدقة 1080p بصوت أصلي، يشمل حوارًا متزامنًا مع الشفاه ومؤثرات وموسيقى. وتقول Sand AI إن إصدارات مفتوحة المصدر وتقريرًا تقنيًا سيصدران لاحقًا.",
+  "link": "https://sand.ai/blog/magi-2/"
+ },
+ {
   "date": "2026-12-01",
   "category": "models",
   "impact": 4,
@@ -3742,5 +3764,28 @@
   "summary_en": "A fully open-weights reasoning model for software engineering and agentic work, announced at re:Invent. Amazon says it ranks first among U.S. open-weights models on all seven coding benchmarks it reports, and finishes tasks about 50% faster than Kimi K3.1 Pro.",
   "summary_ar": "نموذج استدلال مفتوح الأوزان بالكامل لهندسة البرمجيات والعمل الوكيلي، أُعلن عنه في مؤتمر re:Invent. وتقول Amazon إنه يتصدر النماذج الأمريكية مفتوحة الأوزان في معايير البرمجة السبعة التي نشرتها، وينجز المهام أسرع بنحو 50% من Kimi K3.1 Pro.",
   "link": "https://www.aboutamazon.com/amazon-ergo"
+ },
+ {
+  "date": "2026-12-01",
+  "category": "research",
+  "impact": 3,
+  "org": "Google DeepMind",
+  "title_en": "CellGemma predicts how human cells react to treatments",
+  "title_ar": "CellGemma يتنبأ باستجابة الخلايا البشرية للعلاجات",
+  "summary_en": "An open model built on Gemma 4 E4B, with nearly 20,000 dedicated gene tokens, that predicts gene-expression changes after a treatment so researchers can screen thousands of strategies virtually. DeepMind says it was the only model in its study to beat the population average on all 32 benchmark evaluations.",
+  "summary_ar": "نموذج مفتوح مبني على Gemma 4 E4B، بنحو 20 ألف رمز مخصص للجينات، يتنبأ بتغيّر نشاط الجينات بعد العلاج ليتيح للباحثين فحص آلاف الاستراتيجيات افتراضيًا. وتقول DeepMind إنه النموذج الوحيد في دراستها الذي تفوّق على متوسط الاستجابة في جميع التقييمات الـ32.",
+  "link": "https://deepmind.google/models/gemma/cellgemma/",
+  "precision": "month"
+ },
+ {
+  "date": "2026-12-02",
+  "category": "models",
+  "impact": 2,
+  "org": "Fish Audio",
+  "title_en": "Fish Audio S3 Pro, text-to-speech for voice agents",
+  "title_ar": "Fish Audio S3 Pro، تحويل النص إلى كلام للوكلاء الصوتيين",
+  "summary_en": "A flagship text-to-speech model for live calls, built to read numbers, addresses and codes correctly. Fish Audio says it ranks first on Artificial Analysis Pronunciation Robustness (95.8%, against 91.7% for ElevenLabs v4). API only.",
+  "summary_ar": "نموذج رائد لتحويل النص إلى كلام في المكالمات الحية، مصمم لقراءة الأرقام والعناوين والرموز بدقة. وتقول Fish Audio إنه الأول في اختبار Artificial Analysis لدقة النطق (95.8% مقابل 91.7% لـElevenLabs v4). متاح عبر الواجهة البرمجية فقط.",
+  "link": "https://fish.audio/blog/fish-audio-s3-pro/"
  }
 ]
