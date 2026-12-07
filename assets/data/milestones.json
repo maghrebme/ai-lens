@@ -3787,5 +3787,27 @@
   "summary_en": "A flagship text-to-speech model for live calls, built to read numbers, addresses and codes correctly. Fish Audio says it ranks first on Artificial Analysis Pronunciation Robustness (95.8%, against 91.7% for ElevenLabs v4). API only.",
   "summary_ar": "نموذج رائد لتحويل النص إلى كلام في المكالمات الحية، مصمم لقراءة الأرقام والعناوين والرموز بدقة. وتقول Fish Audio إنه الأول في اختبار Artificial Analysis لدقة النطق (95.8% مقابل 91.7% لـElevenLabs v4). متاح عبر الواجهة البرمجية فقط.",
   "link": "https://fish.audio/blog/fish-audio-s3-pro/"
+ },
+ {
+  "date": "2026-12-02",
+  "category": "policy",
+  "impact": 4,
+  "org": "NSA",
+  "title_en": "NSA urges immediate move to post-quantum cryptography",
+  "title_ar": "وكالة الأمن القومي الأمريكية تدعو إلى انتقال فوري للتشفير ما بعد الكمي",
+  "summary_en": "The NSA advised national security system owners to prioritise the CNSA 2.0 suite and inventory vulnerable cryptography, citing discoveries responsibly disclosed by frontier AI companies alongside the quantum threat. Nine companies including Anthropic, Google and OpenAI backed the guidance.",
+  "summary_ar": "دعت وكالة الأمن القومي الأمريكية مالكي أنظمة الأمن القومي إلى إعطاء الأولوية لمجموعة خوارزميات CNSA 2.0 وحصر اعتمادهم على التشفير الضعيف، مستندةً إلى اكتشافات أفصحت عنها شركات ذكاء اصطناعي رائدة إلى جانب التهديد الكمي. وأيدت تسع شركات منها Anthropic وGoogle وOpenAI هذه التوجيهات.",
+  "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+ },
+ {
+  "date": "2026-12-05",
+  "category": "research",
+  "impact": 5,
+  "org": "OpenAI",
+  "title_en": "OpenAI and Anthropic say AI found cryptography weaknesses",
+  "title_ar": "OpenAI وAnthropic: نماذج ذكاء اصطناعي كشفت ثغرات في التشفير",
+  "summary_en": "OpenAI and Anthropic say unreleased models, tested separately at each lab, found long-standing mathematical weaknesses in some internet cryptography. They say there is no immediate threat and NIST post-quantum standards are unaffected, and they will migrate to post-quantum cryptography in the first half of 2027.",
+  "summary_ar": "تقول OpenAI وAnthropic إن نماذج غير منشورة، اختُبرت في كل مختبر على حدة، كشفت ثغرات رياضية قديمة في بعض أنظمة التشفير التي تحمي الإنترنت. وتؤكدان عدم وجود تهديد فوري وأن معايير NIST لما بعد الكم غير متأثرة، وستنتقلان إلى التشفير ما بعد الكمي في النصف الأول من 2027.",
+  "link": "https://www.anthropic.com/news/joint-statement-cryptography"
  }
 ]
