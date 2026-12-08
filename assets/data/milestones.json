@@ -3787,5 +3787,16 @@
   "summary_en": "A flagship text-to-speech model for live calls, built to read numbers, addresses and codes correctly. Fish Audio says it ranks first on Artificial Analysis Pronunciation Robustness (95.8%, against 91.7% for ElevenLabs v4). API only.",
   "summary_ar": "نموذج رائد لتحويل النص إلى كلام في المكالمات الحية، مصمم لقراءة الأرقام والعناوين والرموز بدقة. وتقول Fish Audio إنه الأول في اختبار Artificial Analysis لدقة النطق (95.8% مقابل 91.7% لـElevenLabs v4). متاح عبر الواجهة البرمجية فقط.",
   "link": "https://fish.audio/blog/fish-audio-s3-pro/"
+ },
+ {
+  "date": "2026-12-03",
+  "category": "models",
+  "impact": 3,
+  "org": "Google",
+  "title_en": "MedGemma 2, an open model for medical AI agents",
+  "title_ar": "MedGemma 2، نموذج مفتوح لوكلاء الذكاء الاصطناعي الطبي",
+  "summary_en": "Google's open health models, built on Gemma 4, move from answering questions to using tools, such as querying medical records and calculating clinical scores, and citing their references. They come in two sizes: a 26B mixture of experts and an E4B that needs about 4–5 GB when compressed. Google says they are not for direct clinical decisions.",
+  "summary_ar": "نماذج Google الصحية المفتوحة، المبنية على Gemma 4، تنتقل من الإجابة عن الأسئلة إلى استخدام الأدوات، مثل الاستعلام من السجلات الطبية وحساب المؤشرات السريرية، مع الاستشهاد بالمراجع. تأتي بحجمين: 26B بمعمارية خليط الخبراء، وE4B الذي يحتاج نحو 4 إلى 5 غيغابايت عند ضغطه. وتؤكد Google أنها غير مخصصة لاتخاذ قرارات سريرية مباشرة.",
+  "link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
  }
 ]
