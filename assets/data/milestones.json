@@ -3798,5 +3798,27 @@
   "summary_en": "Google's open health models, built on Gemma 4, move from answering questions to using tools, such as querying medical records and calculating clinical scores, and citing their references. They come in two sizes: a 26B mixture of experts and an E4B that needs about 4–5 GB when compressed. Google says they are not for direct clinical decisions.",
   "summary_ar": "نماذج Google الصحية المفتوحة، المبنية على Gemma 4، تنتقل من الإجابة عن الأسئلة إلى استخدام الأدوات، مثل الاستعلام من السجلات الطبية وحساب المؤشرات السريرية، مع الاستشهاد بالمراجع. تأتي بحجمين: 26B بمعمارية خليط الخبراء، وE4B الذي يحتاج نحو 4 إلى 5 غيغابايت عند ضغطه. وتؤكد Google أنها غير مخصصة لاتخاذ قرارات سريرية مباشرة.",
   "link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+ },
+ {
+  "date": "2026-12-07",
+  "category": "models",
+  "impact": 2,
+  "org": "Cohere",
+  "title_en": "Cohere releases Transcribe 2, open-weight speech recognition",
+  "title_ar": "Cohere تطلق Transcribe 2، نموذجًا مفتوح الأوزان للتعرف على الكلام",
+  "summary_en": "A 2B-parameter speech recognition model and a 450M Nano version, both open under Apache 2.0, trained on 14 languages including Arabic. Cohere says it is the most accurate open-weight model on the Hugging Face Open ASR Leaderboard, with a 4.39% English word error rate.",
+  "summary_ar": "نموذج للتعرف على الكلام بـ2 مليار معامل ونسخة Nano بـ450 مليونًا، كلاهما مفتوح برخصة Apache 2.0 ومدرّب على 14 لغة منها العربية. وتقول Cohere إنه أدق نموذج مفتوح الأوزان في لوحة Hugging Face للتعرف على الكلام، بنسبة خطأ 4.39% في الإنجليزية.",
+  "link": "https://cohere.com/blog/transcribe-2"
+ },
+ {
+  "date": "2026-12-08",
+  "category": "models",
+  "impact": 3,
+  "org": "Google",
+  "title_en": "Nano Banana 3 brings layer-level image editing",
+  "title_ar": "Nano Banana 3 يضيف تعديل الصور على مستوى الطبقات",
+  "summary_en": "Google's new image model isolates single objects, splits an image into editable layers, recolours by hex code, changes fonts by name and makes transparent backgrounds and SVG output. It rolls out across the Gemini app, Search, Workspace, the API and tools such as Adobe and Figma, with SynthID and C2PA credentials on every image.",
+  "summary_ar": "نموذج الصور الجديد من Google يعزل العناصر منفردة، ويقسّم الصورة إلى طبقات قابلة للتعديل، ويغيّر الألوان برمز hex والخطوط بالاسم، وينتج خلفيات شفافة وملفات SVG. ويُطرح في تطبيق Gemini والبحث وWorkspace والواجهة البرمجية وأدوات مثل Adobe وFigma، مع علامة SynthID وبيانات C2PA على كل صورة.",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
  }
 ]
