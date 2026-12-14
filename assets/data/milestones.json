@@ -3820,5 +3820,38 @@
   "summary_en": "Google's new image model isolates single objects, splits an image into editable layers, recolours by hex code, changes fonts by name and makes transparent backgrounds and SVG output. It rolls out across the Gemini app, Search, Workspace, the API and tools such as Adobe and Figma, with SynthID and C2PA credentials on every image.",
   "summary_ar": "نموذج الصور الجديد من Google يعزل العناصر منفردة، ويقسّم الصورة إلى طبقات قابلة للتعديل، ويغيّر الألوان برمز hex والخطوط بالاسم، وينتج خلفيات شفافة وملفات SVG. ويُطرح في تطبيق Gemini والبحث وWorkspace والواجهة البرمجية وأدوات مثل Adobe وFigma، مع علامة SynthID وبيانات C2PA على كل صورة.",
   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+ },
+ {
+  "date": "2026-12-09",
+  "category": "products",
+  "impact": 2,
+  "org": "Google",
+  "title_en": "Google opens Gemini agent to businesses worldwide",
+  "title_ar": "Google تتيح وكيل Gemini للشركات حول العالم",
+  "summary_en": "Google Cloud says it is rolling out global access to its Gemini agent for organisations of every size. The agent is optimised for Gemini 4 Neon, built into Workspace, and adds specialised helper agents called minis.",
+  "summary_ar": "تقول Google Cloud إنها تتيح الوصول العالمي إلى وكيل Gemini للمؤسسات بجميع أحجامها. والوكيل مُحسَّن لـ Gemini 4 Neon ومدمج في Workspace، ويضيف وكلاء مساعدين متخصصين يُسمّون minis.",
+  "link": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+ },
+ {
+  "date": "2026-12-10",
+  "category": "research",
+  "impact": 3,
+  "org": "Google DeepMind",
+  "title_en": "DeepMind unveils AlphaFold Kinome for cell signalling",
+  "title_ar": "DeepMind تكشف عن AlphaFold Kinome لرسم إشارات الخلية",
+  "summary_en": "Google DeepMind says AlphaFold Kinome is a new molecular-biology model built on AlphaFold 3 that predicts how kinases switch proteins on and off, helping map signalling inside cells.",
+  "summary_ar": "تقول Google DeepMind إن AlphaFold Kinome نموذج جديد في البيولوجيا الجزيئية مبني على AlphaFold 3، يتنبأ بكيفية تشغيل إنزيمات الكيناز للبروتينات وإيقافها، للمساعدة في رسم خرائط الإشارات داخل الخلايا.",
+  "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+ },
+ {
+  "date": "2026-12-10",
+  "category": "products",
+  "impact": 3,
+  "org": "Google",
+  "title_en": "Google's Gemini-powered smart glasses go on sale",
+  "title_ar": "نظارات Google الذكية المدعومة بـ Gemini تُطرح للبيع",
+  "summary_en": "Google says Gemini-powered glasses from Gentle Monster and Warby Parker are available today, offering features such as hands-free live translation, navigation and calls.",
+  "summary_ar": "تقول Google إن نظارات مدعومة بـ Gemini من Gentle Monster وWarby Parker متاحة اعتباراً من اليوم، وتوفر ميزات مثل الترجمة الفورية دون استخدام اليدين والملاحة وإجراء المكالمات.",
+  "link": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
  }
 ]
