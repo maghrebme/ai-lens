@@ -3820,5 +3820,38 @@
   "summary_en": "Google's new image model isolates single objects, splits an image into editable layers, recolours by hex code, changes fonts by name and makes transparent backgrounds and SVG output. It rolls out across the Gemini app, Search, Workspace, the API and tools such as Adobe and Figma, with SynthID and C2PA credentials on every image.",
   "summary_ar": "نموذج الصور الجديد من Google يعزل العناصر منفردة، ويقسّم الصورة إلى طبقات قابلة للتعديل، ويغيّر الألوان برمز hex والخطوط بالاسم، وينتج خلفيات شفافة وملفات SVG. ويُطرح في تطبيق Gemini والبحث وWorkspace والواجهة البرمجية وأدوات مثل Adobe وFigma، مع علامة SynthID وبيانات C2PA على كل صورة.",
   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+ },
+ {
+  "date": "2026-12-16",
+  "category": "models",
+  "impact": 3,
+  "org": "Physical Intelligence",
+  "title_en": "Physical Intelligence unveils action-native robot model π1",
+  "title_ar": "Physical Intelligence تكشف عن نموذج الروبوتات π1",
+  "summary_en": "Physical Intelligence unveiled π1, a robot model trained with robot actions built in from the start of pre-training. The company says π1 can carry out physical tasks lasting just under 7 minutes, versus 39 seconds for π0.7.",
+  "summary_ar": "كشفت Physical Intelligence عن π1، وهو نموذج للروبوتات دُمجت فيه أفعال الروبوت منذ بداية التدريب المسبق. وتقول الشركة إن π1 قادر على تنفيذ مهام مادية تستغرق قرابة سبع دقائق، مقابل 39 ثانية لنموذج π0.7.",
+  "link": "https://www.pi.website/blog/pi1"
+ },
+ {
+  "date": "2026-12-17",
+  "category": "models",
+  "impact": 4,
+  "org": "Mistral AI",
+  "title_en": "Mistral AI releases Mistral 5 Nano and Flash open weights",
+  "title_ar": "Mistral AI تطلق نموذجي Mistral 5 Nano وFlash بأوزان مفتوحة",
+  "summary_en": "Mistral released public previews of Mistral 5 Nano (95B total, 6.7B active) and Flash (422B total, 24.1B active), pretrained with NVIDIA, with 1M-token context. Mistral says Flash matches the latest DeepSeek, GLM and Qwen models.",
+  "summary_ar": "أطلقت Mistral نسختين تجريبيتين عامتين من Mistral 5 Nano (95 مليار معامل، 6.7 مليار نشط) وFlash (422 مليارًا، 24.1 مليار نشط)، دُرّبا مسبقًا مع NVIDIA بسياق مليون رمز. وتقول Mistral إن Flash يضاهي أحدث نماذج DeepSeek وGLM وQwen.",
+  "link": "https://mistral.ai/news/mistral-5"
+ },
+ {
+  "date": "2026-12-18",
+  "category": "models",
+  "impact": 3,
+  "org": "Meta",
+  "title_en": "Meta releases open-weight Muse Glimmer 1.5",
+  "title_ar": "Meta تطلق نموذج Muse Glimmer 1.5 بأوزان مفتوحة",
+  "summary_en": "Meta released Muse Glimmer 1.5, a 30-billion-parameter dense multimodal model accepting images and video, with weights on Hugging Face. Meta says it runs coding and agent tasks on a Mac or PC with one consumer GPU.",
+  "summary_ar": "أطلقت Meta نموذج Muse Glimmer 1.5، وهو نموذج كثيف متعدد الوسائط بثلاثين مليار معامل يقبل الصور والفيديو، مع إتاحة أوزانه على Hugging Face. وتقول Meta إنه ينفذ مهام البرمجة والوكلاء على جهاز Mac أو PC بوحدة معالجة رسومية استهلاكية واحدة.",
+  "link": "https://research.meta.ai/blog/muse-glimmer-1-5"
  }
 ]
