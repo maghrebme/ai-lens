@@ -3744,6 +3744,18 @@
   "link": "https://thinkingmachines.ai/news/inkling-2-mini/"
  },
  {
+  "date": "2026-11-23",
+  "precision": "month",
+  "category": "models",
+  "impact": 3,
+  "org": "Zhipu AI",
+  "title_en": "GLM-5.4, Zhipu's first Loop Transformer flagship",
+  "title_ar": "GLM-5.4، أول نموذج رائد من Zhipu بمعمارية Loop Transformer",
+  "summary_en": "Z.ai's new flagship reuses the layers of its GLM-5 base across two passes, which Z.ai says reaches the level of 2–3 trillion-parameter models, with a 1M-token context and image input. It comes to the GLM Coding Plan and Z.ai's AutoClaw agent.",
+  "summary_ar": "النموذج الرائد الجديد من Z.ai يعيد استخدام طبقات نموذج GLM-5 في مرورين، وتقول Z.ai إنه يبلغ مستوى نماذج من 2 إلى 3 تريليونات معامل، بسياق مليون رمز وقراءة للصور. ويُتاح في خطة GLM للبرمجة ووكيل AutoClaw.",
+  "link": "https://docs.z.ai/guides/llm/glm-5.4"
+ },
+ {
   "date": "2026-11-24",
   "category": "models",
   "impact": 3,
@@ -3800,6 +3812,18 @@
   "link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
  },
  {
+  "date": "2026-12-04",
+  "precision": "month",
+  "category": "models",
+  "impact": 3,
+  "org": "Alibaba",
+  "title_en": "Qwen4-35B-A3B, the first open-weight Qwen 4 model",
+  "title_ar": "Qwen4-35B-A3B، أول نموذج مفتوح الأوزان من Qwen 4",
+  "summary_en": "Alibaba's first open Qwen 4 release: a mixture of experts with 35B parameters (3B active) and a 1M-token native context, under Apache 2.0 on Hugging Face. The flagship Qwen4-Max remains closed.",
+  "summary_ar": "أول إصدار مفتوح من Qwen 4 لدى Alibaba: نموذج بمعمارية خليط الخبراء بـ35 مليار معامل (3 مليارات نشطة) وسياق أصلي بمليون رمز، برخصة Apache 2.0 على Hugging Face. ويبقى النموذج الرائد Qwen4-Max مغلقًا.",
+  "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+ },
+ {
   "date": "2026-12-07",
   "category": "models",
   "impact": 2,
@@ -3820,5 +3844,126 @@
   "summary_en": "Google's new image model isolates single objects, splits an image into editable layers, recolours by hex code, changes fonts by name and makes transparent backgrounds and SVG output. It rolls out across the Gemini app, Search, Workspace, the API and tools such as Adobe and Figma, with SynthID and C2PA credentials on every image.",
   "summary_ar": "نموذج الصور الجديد من Google يعزل العناصر منفردة، ويقسّم الصورة إلى طبقات قابلة للتعديل، ويغيّر الألوان برمز hex والخطوط بالاسم، وينتج خلفيات شفافة وملفات SVG. ويُطرح في تطبيق Gemini والبحث وWorkspace والواجهة البرمجية وأدوات مثل Adobe وFigma، مع علامة SynthID وبيانات C2PA على كل صورة.",
   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+ },
+ {
+  "date": "2026-12-09",
+  "category": "products",
+  "impact": 2,
+  "org": "Google",
+  "title_en": "Google opens Gemini agent to businesses worldwide",
+  "title_ar": "Google تتيح وكيل Gemini للشركات حول العالم",
+  "summary_en": "Google Cloud says it is rolling out global access to its Gemini agent for organisations of every size. The agent is optimised for Gemini 4 Neon, built into Workspace, and adds specialised helper agents called minis.",
+  "summary_ar": "تقول Google Cloud إنها تتيح الوصول العالمي إلى وكيل Gemini للمؤسسات بجميع أحجامها. والوكيل مُحسَّن لـ Gemini 4 Neon ومدمج في Workspace، ويضيف وكلاء مساعدين متخصصين يُسمّون minis.",
+  "link": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+ },
+ {
+  "date": "2026-12-10",
+  "category": "research",
+  "impact": 3,
+  "org": "Google DeepMind",
+  "title_en": "DeepMind unveils AlphaFold Kinome for cell signalling",
+  "title_ar": "DeepMind تكشف عن AlphaFold Kinome لرسم إشارات الخلية",
+  "summary_en": "Google DeepMind says AlphaFold Kinome is a new molecular-biology model built on AlphaFold 3 that predicts how kinases switch proteins on and off, helping map signalling inside cells.",
+  "summary_ar": "تقول Google DeepMind إن AlphaFold Kinome نموذج جديد في البيولوجيا الجزيئية مبني على AlphaFold 3، يتنبأ بكيفية تشغيل إنزيمات الكيناز للبروتينات وإيقافها، للمساعدة في رسم خرائط الإشارات داخل الخلايا.",
+  "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+ },
+ {
+  "date": "2026-12-10",
+  "category": "products",
+  "impact": 3,
+  "org": "Google",
+  "title_en": "Google's Gemini-powered smart glasses go on sale",
+  "title_ar": "نظارات Google الذكية المدعومة بـ Gemini تُطرح للبيع",
+  "summary_en": "Google says Gemini-powered glasses from Gentle Monster and Warby Parker are available today, offering features such as hands-free live translation, navigation and calls.",
+  "summary_ar": "تقول Google إن نظارات مدعومة بـ Gemini من Gentle Monster وWarby Parker متاحة اعتباراً من اليوم، وتوفر ميزات مثل الترجمة الفورية دون استخدام اليدين والملاحة وإجراء المكالمات.",
+  "link": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+ },
+ {
+  "date": "2026-12-10",
+  "category": "products",
+  "impact": 2,
+  "org": "Anthropic",
+  "title_en": "Claude Duet opens to all paid Claude plans",
+  "title_ar": "Claude Duet متاح لجميع خطط Claude المدفوعة",
+  "summary_en": "Anthropic's proactive agent app leaves research preview with no waitlist, for Pro, Max, Ultra and Team on iOS, Android, Mac and web. It is not yet available in the EEA, the UK or Switzerland.",
+  "summary_ar": "تطبيق الوكيل الاستباقي من Anthropic يخرج من مرحلة المعاينة البحثية دون قائمة انتظار، لخطط Pro وMax وUltra وTeam على iOS وAndroid وMac والويب. ولا يتوفر بعد في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا.",
+  "link": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+ },
+ {
+  "date": "2026-12-11",
+  "category": "models",
+  "impact": 4,
+  "org": "OpenAI",
+  "title_en": "GPT-6.3 Astra adds native audio and video and a persistent mode",
+  "title_ar": "GPT-6.3 Astra يضيف فهمًا أصليًا للصوت والفيديو ووضع العمل المستمر",
+  "summary_en": "OpenAI's new flagship processes sound and video directly and, in a persistent mode in Codex and the API, works on one problem for hours or more than a day. OpenAI reports 67.3% on Terminal-Bench 4.1. Outside testers have since probed it on lip reading and reconstructing hidden handwriting, with mixed results.",
+  "summary_ar": "النموذج الرائد الجديد من OpenAI يعالج الصوت والفيديو مباشرة، ويعمل في وضع مستمر في Codex والواجهة البرمجية على مسألة واحدة لساعات أو لأكثر من يوم. وتقول OpenAI إنه حقق 67.3% في Terminal-Bench 4.1. وقد اختبره باحثون مستقلون لاحقًا في قراءة الشفاه وإعادة بناء الكتابة اليدوية المخفية، بنتائج متفاوتة.",
+  "link": "https://openai.com/index/introducing-gpt-6-3-astra/"
+ },
+ {
+  "date": "2026-12-14",
+  "category": "products",
+  "impact": 3,
+  "org": "OpenAI",
+  "title_en": "OpenAI launches Skydive, voice control of your computer",
+  "title_ar": "OpenAI تطلق Skydive للتحكم في الحاسوب بالصوت",
+  "summary_en": "A new mode in the ChatGPT desktop app that sees the screen and clicks, types and switches apps on the user's own computer as they speak or type. It starts on macOS for Pro and Business Premium users, with OpenAI reporting responses up to 26× faster than its earlier computer use.",
+  "summary_ar": "وضع جديد في تطبيق ChatGPT لسطح المكتب يرى الشاشة وينقر ويكتب ويتنقل بين التطبيقات على حاسوب المستخدم أثناء حديثه أو كتابته. ويبدأ على macOS لمستخدمي Pro وBusiness Premium، وتقول OpenAI إن استجابته أسرع حتى 26 مرة من ميزة استخدام الحاسوب السابقة.",
+  "link": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/"
+ },
+ {
+  "date": "2026-12-14",
+  "category": "models",
+  "impact": 3,
+  "org": "DeepSeek",
+  "title_en": "DeepSeek-V4.1-Flash-1214, trained on NVIDIA and Ascend chips",
+  "title_ar": "DeepSeek-V4.1-Flash-1214، مدرَّب على رقائق NVIDIA وAscend",
+  "summary_en": "An update of V4.1-Flash at unchanged API prices, jointly trained on NVIDIA and Huawei Ascend 950DT chips. DeepSeek reports 83.3 on OSWorld V2.1 for computer tasks and 61.1 on Terminal-Bench 4.1.",
+  "summary_ar": "تحديث لـV4.1-Flash بأسعار الواجهة البرمجية نفسها، دُرّب بشكل مشترك على رقائق NVIDIA وHuawei Ascend 950DT. وتقول DeepSeek إنه حقق 83.3 في OSWorld V2.1 لمهام الحاسوب و61.1 في Terminal-Bench 4.1.",
+  "link": "https://api-docs.deepseek.com/updates/#2026-12-14"
+ },
+ {
+  "date": "2026-12-16",
+  "category": "models",
+  "impact": 3,
+  "org": "Physical Intelligence",
+  "title_en": "Physical Intelligence unveils action-native robot model π1",
+  "title_ar": "Physical Intelligence تكشف عن نموذج الروبوتات π1",
+  "summary_en": "Physical Intelligence unveiled π1, a robot model trained with robot actions built in from the start of pre-training. The company says π1 can carry out physical tasks lasting just under 7 minutes, versus 39 seconds for π0.7.",
+  "summary_ar": "كشفت Physical Intelligence عن π1، وهو نموذج للروبوتات دُمجت فيه أفعال الروبوت منذ بداية التدريب المسبق. وتقول الشركة إن π1 قادر على تنفيذ مهام مادية تستغرق قرابة سبع دقائق، مقابل 39 ثانية لنموذج π0.7.",
+  "link": "https://www.pi.website/blog/pi1"
+ },
+ {
+  "date": "2026-12-16",
+  "category": "models",
+  "impact": 3,
+  "org": "Google",
+  "title_en": "Gemini Live Duplex 1 can see, listen and talk at once",
+  "title_ar": "Gemini Live Duplex 1 يرى ويسمع ويتحدث في آن واحد",
+  "summary_en": "Google's first full-duplex model, which talks without waiting for turns, plus Gemini Live 1 for production voice agents in 70+ languages. Google says Duplex 1 ranks first and Live 1 third on the Artificial Analysis Speech-to-Speech Index; Live 1 is rolling out in the Gemini app.",
+  "summary_ar": "أول نموذج ثنائي الاتجاه الكامل من Google، يتحدث دون انتظار الأدوار، ومعه Gemini Live 1 للوكلاء الصوتيين بأكثر من 70 لغة. وتقول Google إن Duplex 1 الأول وLive 1 الثالث في مؤشر Artificial Analysis للكلام إلى كلام، ويُطرح Live 1 في تطبيق Gemini.",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+ },
+ {
+  "date": "2026-12-17",
+  "category": "models",
+  "impact": 4,
+  "org": "Mistral AI",
+  "title_en": "Mistral AI releases Mistral 5 Nano and Flash open weights",
+  "title_ar": "Mistral AI تطلق نموذجي Mistral 5 Nano وFlash بأوزان مفتوحة",
+  "summary_en": "Mistral released public previews of Mistral 5 Nano (95B total, 6.7B active) and Flash (422B total, 24.1B active), pretrained with NVIDIA, with 1M-token context. Mistral says Flash matches the latest DeepSeek, GLM and Qwen models.",
+  "summary_ar": "أطلقت Mistral نسختين تجريبيتين عامتين من Mistral 5 Nano (95 مليار معامل، 6.7 مليار نشط) وFlash (422 مليارًا، 24.1 مليار نشط)، دُرّبا مسبقًا مع NVIDIA بسياق مليون رمز. وتقول Mistral إن Flash يضاهي أحدث نماذج DeepSeek وGLM وQwen.",
+  "link": "https://mistral.ai/news/mistral-5"
+ },
+ {
+  "date": "2026-12-18",
+  "category": "models",
+  "impact": 3,
+  "org": "Meta",
+  "title_en": "Meta releases open-weight Muse Glimmer 1.5",
+  "title_ar": "Meta تطلق نموذج Muse Glimmer 1.5 بأوزان مفتوحة",
+  "summary_en": "Meta released Muse Glimmer 1.5, a 30-billion-parameter dense multimodal model accepting images and video, with weights on Hugging Face. Meta says it runs coding and agent tasks on a Mac or PC with one consumer GPU.",
+  "summary_ar": "أطلقت Meta نموذج Muse Glimmer 1.5، وهو نموذج كثيف متعدد الوسائط بثلاثين مليار معامل يقبل الصور والفيديو، مع إتاحة أوزانه على Hugging Face. وتقول Meta إنه ينفذ مهام البرمجة والوكلاء على جهاز Mac أو PC بوحدة معالجة رسومية استهلاكية واحدة.",
+  "link": "https://research.meta.ai/blog/muse-glimmer-1-5"
  }
 ]
