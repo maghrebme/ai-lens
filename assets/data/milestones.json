@@ -3965,5 +3965,38 @@
   "summary_en": "Meta released Muse Glimmer 1.5, a 30-billion-parameter dense multimodal model accepting images and video, with weights on Hugging Face. Meta says it runs coding and agent tasks on a Mac or PC with one consumer GPU.",
   "summary_ar": "أطلقت Meta نموذج Muse Glimmer 1.5، وهو نموذج كثيف متعدد الوسائط بثلاثين مليار معامل يقبل الصور والفيديو، مع إتاحة أوزانه على Hugging Face. وتقول Meta إنه ينفذ مهام البرمجة والوكلاء على جهاز Mac أو PC بوحدة معالجة رسومية استهلاكية واحدة.",
   "link": "https://research.meta.ai/blog/muse-glimmer-1-5"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "models",
+  "impact": 4,
+  "org": "Anthropic",
+  "title_en": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+  "title_ar": "Anthropic تطلق Claude Opus 5.6 وSonnet 5.6",
+  "summary_en": "Anthropic says Opus 5.6 and Sonnet 5.6 improve on the 5.5 models at the same per-token price, with Opus notably better at vision and spatial tasks. Sonnet 5.6 becomes the Free plan default, and new safeguards redirect most blocked requests to an earlier model.",
+  "summary_ar": "تقول Anthropic إن Opus 5.6 وSonnet 5.6 يتفوقان على نماذج 5.5 بالسعر نفسه لكل رمز، مع تحسن ملحوظ لـOpus في المهام البصرية والمكانية. وأصبح Sonnet 5.6 النموذج الافتراضي في الخطة المجانية، فيما تعيد ضمانات جديدة توجيه معظم الطلبات المحظورة إلى نموذج أقدم.",
+  "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "models",
+  "impact": 4,
+  "org": "OpenAI",
+  "title_en": "OpenAI launches Voyager program and GPT-Ada model",
+  "title_ar": "OpenAI تطلق برنامج Voyager ونموذج GPT-Ada",
+  "summary_en": "OpenAI's Voyager program gives invited companies and research organisations access to models in development, starting with GPT-Ada. OpenAI claims GPT-Ada's RISC-V CPU designs averaged about 5.0× reference-core throughput, versus 2.1× for GPT-6.3 Astra.",
+  "summary_ar": "يتيح برنامج Voyager من OpenAI لشركات ومؤسسات بحثية مدعوة الوصول إلى نماذج قيد التطوير، بدءًا بنموذج GPT-Ada. وتقول OpenAI إن تصاميم GPT-Ada لمعالجات RISC-V حققت في المتوسط نحو 5.0 أضعاف أداء النواة المرجعية، مقابل 2.1 ضعف لـGPT-6.3 Astra.",
+  "link": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596"
+ },
+ {
+  "date": "2026-12-22",
+  "category": "models",
+  "impact": 3,
+  "org": "Moonshot AI",
+  "title_en": "Moonshot releases Kimi K3.2 Flash, its first Flash model",
+  "title_ar": "Moonshot تطلق Kimi K3.2 Flash، أول نموذج Flash لديها",
+  "summary_en": "Moonshot AI's first speed- and cost-focused model offers a 1M-token context with image and video input, available in Kimi apps now. Moonshot says API access and open weights will follow in the coming weeks, and that K3.1 Pro remains its stronger model.",
+  "summary_ar": "أول نموذج من Moonshot AI يركز على السرعة وانخفاض التكلفة، بسياق يبلغ مليون رمز ويقبل الصور والفيديو، وهو متاح الآن في تطبيقات Kimi. وتقول Moonshot إن الوصول عبر API والأوزان المفتوحة سيأتيان خلال الأسابيع المقبلة، وإن K3.1 Pro يبقى نموذجها الأقوى.",
+  "link": "https://www.kimi.ai/blog/kimi-k3-2-flash"
  }
 ]
