@@ -3945,6 +3945,28 @@
   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
  },
  {
+  "date": "2026-12-16",
+  "category": "models",
+  "impact": 3,
+  "org": "Google",
+  "title_en": "Gemini Titanium, a restricted model for cyber defence",
+  "title_ar": "Gemini Titanium، نموذج مقيّد الوصول للدفاع السيبراني",
+  "summary_en": "Google calls it its frontier cybersecurity model and limits it to vetted partners through a new Fairwind Beacon tier. Google says five research groups given 48 hours of access reported more than 100 previously unknown vulnerabilities.",
+  "summary_ar": "تصفه Google بأنه نموذجها المتقدم للأمن السيبراني، وتقصره على شركاء خضعوا للتدقيق عبر فئة جديدة باسم Fairwind Beacon. وتقول Google إن خمس مجموعات بحثية أُتيح لها استخدامه 48 ساعة أبلغت عن أكثر من 100 ثغرة لم تكن معروفة.",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+ },
+ {
+  "date": "2026-12-16",
+  "category": "models",
+  "impact": 3,
+  "org": "Meta",
+  "title_en": "Meta launches Muse Video 2 and Muse Image 2",
+  "title_ar": "Meta تطلق Muse Video 2 وMuse Image 2",
+  "summary_en": "Meta's new media models are live in the Muse app and Meta AI, and open to developers through its API. Muse Video 2 generates clips of up to 30 seconds with synchronised audio, and generated media carries an invisible watermark.",
+  "summary_ar": "نموذجا Meta الجديدان للوسائط متاحان في تطبيق Muse وMeta AI، وللمطورين عبر واجهتها البرمجية. يولّد Muse Video 2 مقاطع تصل إلى 30 ثانية بصوت متزامن، وتحمل الوسائط المولّدة علامة مائية غير مرئية.",
+  "link": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+ },
+ {
   "date": "2026-12-17",
   "category": "models",
   "impact": 4,
@@ -3965,5 +3987,93 @@
   "summary_en": "Meta released Muse Glimmer 1.5, a 30-billion-parameter dense multimodal model accepting images and video, with weights on Hugging Face. Meta says it runs coding and agent tasks on a Mac or PC with one consumer GPU.",
   "summary_ar": "أطلقت Meta نموذج Muse Glimmer 1.5، وهو نموذج كثيف متعدد الوسائط بثلاثين مليار معامل يقبل الصور والفيديو، مع إتاحة أوزانه على Hugging Face. وتقول Meta إنه ينفذ مهام البرمجة والوكلاء على جهاز Mac أو PC بوحدة معالجة رسومية استهلاكية واحدة.",
   "link": "https://research.meta.ai/blog/muse-glimmer-1-5"
+ },
+ {
+  "date": "2026-12-18",
+  "category": "models",
+  "impact": 3,
+  "org": "Google",
+  "title_en": "Gemini Helium, a faster and cheaper Gemini for agents",
+  "title_ar": "Gemini Helium، نموذج أسرع وأقل تكلفة للوكلاء",
+  "summary_en": "Google's model for high-volume work and parallel subagents has a 1M-token context and costs $1.50 per million input tokens and $7.50 per million output tokens. Google says it matches Gemini Hydrogen's top intelligence score with over 40% fewer output tokens.",
+  "summary_ar": "نموذج من Google للمهام الكثيفة والوكلاء الفرعيين المتوازين، بسياق يبلغ مليون رمز وبسعر 1.50 دولار لكل مليون رمز إدخال و7.50 دولار لكل مليون رمز إخراج. وتقول Google إنه يضاهي أعلى درجة ذكاء لـGemini Hydrogen باستخدام رموز إخراج أقل بأكثر من 40%.",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+ },
+ {
+  "date": "2026-12-18",
+  "category": "models",
+  "impact": 3,
+  "org": "OpenAI",
+  "title_en": "GPT-Live-1.2 adds live video to ChatGPT voice",
+  "title_ar": "GPT-Live-1.2 يضيف الفيديو المباشر إلى صوت ChatGPT",
+  "summary_en": "The voice model can listen, speak and see at the same time. It becomes the default voice in ChatGPT's paid plans, with live video and screen sharing on iOS and Android, and is available to developers through the API.",
+  "summary_ar": "يستطيع النموذج الصوتي أن يسمع ويتكلم ويرى في الوقت نفسه. وأصبح الصوت الافتراضي في خطط ChatGPT المدفوعة، مع الفيديو المباشر ومشاركة الشاشة على iOS وAndroid، وهو متاح للمطورين عبر الواجهة البرمجية.",
+  "link": "https://openai.com/index/introducing-gpt-live-1-2/"
+ },
+ {
+  "date": "2026-12-18",
+  "category": "models",
+  "impact": 2,
+  "org": "Prime Intellect",
+  "title_en": "Prime Intellect releases INTELLECT-4 with an open training stack",
+  "title_ar": "Prime Intellect تطلق INTELLECT-4 مع أدوات تدريب مفتوحة",
+  "summary_en": "An open-weight mixture-of-experts model with 284B parameters (13B active) and a 1M-token context, aimed at long-running agents. It is built on the DeepSeek-V4-Flash base with Prime Intellect's own post-training.",
+  "summary_ar": "نموذج مفتوح الأوزان بمعمارية مزيج الخبراء يضم 284 مليار معامل (13 مليارًا نشطة) وسياقًا يبلغ مليون رمز، وموجّه للوكلاء ذوي المهام الطويلة. وهو مبني على النموذج الأساس DeepSeek-V4-Flash مع تدريب لاحق أجرته Prime Intellect.",
+  "link": "https://www.primeintellect.ai/blog/intellect-4"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "models",
+  "impact": 4,
+  "org": "Anthropic",
+  "title_en": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+  "title_ar": "Anthropic تطلق Claude Opus 5.6 وSonnet 5.6",
+  "summary_en": "Anthropic says both models improve on the 5.5 versions at the same per-token price, with Opus notably better at vision and spatial tasks. Sonnet 5.6 becomes the Free plan default, and new safeguards redirect potentially harmful requests to a less capable model in most cases.",
+  "summary_ar": "تقول Anthropic إن النموذجين يتفوقان على إصداري 5.5 بالسعر نفسه لكل رمز، مع تحسن ملحوظ لـOpus في المهام البصرية والمكانية. وأصبح Sonnet 5.6 النموذج الافتراضي في الخطة المجانية، فيما تحوّل ضمانات جديدة الطلبات التي قد تكون ضارة إلى نموذج أقل قدرة في معظم الحالات.",
+  "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+ },
+ {
+  "date": "2026-12-21",
+  "category": "models",
+  "impact": 4,
+  "org": "OpenAI",
+  "title_en": "OpenAI launches Voyager program and GPT-Ada model",
+  "title_ar": "OpenAI تطلق برنامج Voyager ونموذج GPT-Ada",
+  "summary_en": "Voyager gives a small group of companies and research organisations early access to frontier models, starting with GPT-Ada. OpenAI says GPT-Ada's passing RISC-V processor designs averaged an estimated 5.0× the reference core's throughput, versus 2.1× for GPT-6.3 Astra.",
+  "summary_ar": "يمنح Voyager مجموعة صغيرة من الشركات والمؤسسات البحثية وصولًا مبكرًا إلى نماذج متقدمة، بدءًا بـGPT-Ada. وتقول OpenAI إن تصاميم GPT-Ada الناجحة لمعالجات RISC-V بلغت في المتوسط 5.0 أضعاف الأداء المقدّر للنواة المرجعية، مقابل 2.1 ضعف لـGPT-6.3 Astra.",
+  "link": "https://openai.com/index/voyager/"
+ },
+ {
+  "date": "2026-12-22",
+  "category": "models",
+  "impact": 3,
+  "org": "Moonshot AI",
+  "title_en": "Moonshot releases Kimi K3.2 Flash, its first Flash model",
+  "title_ar": "Moonshot تطلق Kimi K3.2 Flash، أول نموذج Flash لديها",
+  "summary_en": "Moonshot's smaller model offers a 1M-token context with image and video input, and is available in Kimi apps. Moonshot says API access and open weights will follow, and that K3.1 Pro is still stronger on more demanding tasks.",
+  "summary_ar": "نموذج أصغر من Moonshot بسياق يبلغ مليون رمز ويقبل الصور والفيديو، وهو متاح في تطبيقات Kimi. وتقول Moonshot إن الوصول عبر الواجهة البرمجية والأوزان المفتوحة سيأتيان لاحقًا، وإن K3.1 Pro لا يزال أقوى في المهام الأصعب.",
+  "link": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+ },
+ {
+  "date": "2026-12-22",
+  "category": "research",
+  "impact": 2,
+  "org": "NVIDIA",
+  "title_en": "NVIDIA releases Dory2.0 4B, a looped language model",
+  "title_ar": "NVIDIA تطلق Dory2.0 4B، نموذجًا لغويًا حلقيًا",
+  "summary_en": "Nemotron-Labs Dory2.0 4B reruns its layers one to four times, set per request, to trade speed for accuracy. NVIDIA reports SWE-bench Verified rising from 47.1 to 65.5 between one and four loops. The weights are open.",
+  "summary_ar": "يعيد Nemotron-Labs Dory2.0 4B تمرير طبقاته من مرة إلى أربع مرات بحسب كل طلب، للموازنة بين السرعة والدقة. وتفيد NVIDIA بارتفاع نتيجته في SWE-bench Verified من 47.1 إلى 65.5 بين حلقة واحدة وأربع. وأوزانه مفتوحة.",
+  "link": "https://research.nvidia.com/labs/nemotron/dory2.0/"
+ },
+ {
+  "date": "2026-12-29",
+  "category": "society",
+  "impact": 4,
+  "org": "Google",
+  "title_en": "Alphabet discloses theft of Gemini 4 code",
+  "title_ar": "Alphabet تكشف عن سرقة شيفرة من Gemini 4",
+  "summary_en": "In an SEC filing, Alphabet said an attacker broke into a cloud testing environment on 24 and 25 December and copied code from versions of Gemini 4 Hydrogen and Carbon. It reports no signs of access to customer, user or training data. The filing does not mention model weights.",
+  "summary_ar": "أفادت Alphabet في إفصاح لهيئة الأوراق المالية الأمريكية بأن مهاجمًا اخترق بيئة اختبار سحابية يومي 24 و25 ديسمبر ونسخ شيفرة من إصدارات Gemini 4 Hydrogen وCarbon. وتقول إنه لا مؤشرات على الوصول إلى بيانات العملاء أو المستخدمين أو التدريب. ولا يذكر الإفصاح أوزان النماذج.",
+  "link": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
  }
 ]
