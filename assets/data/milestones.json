@@ -3827,7 +3827,7 @@
   "date": "2026-12-05",
   "category": "research",
   "impact": 4,
-  "org": "OpenAI & Anthropic",
+  "org": "OpenAI · Anthropic",
   "title_en": "OpenAI and Anthropic report weaknesses in internet cryptography",
   "title_ar": "OpenAI وAnthropic تعلنان عن نقاط ضعف في تشفير الإنترنت",
   "summary_en": "Researchers at each lab separately found mathematical weaknesses in some of the cryptography that protects the internet while testing unreleased models. The labs say there is no immediate threat to the public and NIST's post-quantum standards are unaffected. They will move their own systems to post-quantum cryptography in the first half of 2027.",
