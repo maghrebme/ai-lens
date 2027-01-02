@@ -4,7 +4,7 @@
 
 import { $, esc, safeUrl, T } from './common.js';
 
-export const ORG_ALIASES = { 'Google AI': 'Google', 'Google DeepMind': 'Google', DeepMind: 'Google' };
+export const ORG_ALIASES = { 'Google AI': 'Google', 'Google DeepMind': 'Google', DeepMind: 'Google', SpaceXAI: 'xAI', SpaceXSI: 'xAI' };
 export const orgsOf = (it) => it.org.split(' · ').map((o) => ORG_ALIASES[o] || o);
 
 const ORG_GROUPS = {

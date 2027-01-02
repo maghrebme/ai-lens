@@ -1256,6 +1256,19 @@
   "valuation_currency": "USD"
  },
  {
+  "date": "2026-08-11",
+  "type": "funding",
+  "org": "River AI",
+  "region": "us",
+  "title_en": "River AI raises $1.1 billion",
+  "title_ar": "River AI تجمع 1.1 مليار دولار",
+  "summary_en": "The startup of xAI co-founder Igor Babuschkin raised seed and Series A rounds led by General Catalyst and AMP PBC, with NVIDIA, AMD Ventures, Y Combinator and Temasek taking part.",
+  "summary_ar": "جمعت الشركة الناشئة لإيغور بابوشكين، الشريك المؤسس لـxAI، جولتين تأسيسية ومن الفئة A بقيادة General Catalyst وAMP PBC، وبمشاركة NVIDIA وAMD Ventures وY Combinator وTemasek.",
+  "link": "https://siliconangle.com/2026/08/11/personalized-ai-startup-river-ai-raises-1-1b-consortium-backed-nvidia-amd/",
+  "amount": 1100000000.0,
+  "currency": "USD"
+ },
+ {
   "date": "2026-09-01",
   "type": "strategic",
   "org": "Samsung · Mistral AI",
@@ -1310,6 +1323,19 @@
   "summary_en": "Seed round led by DCVC, announced with the release of its Jev decision model.",
   "summary_ar": "جولة تأسيسية بقيادة DCVC، أُعلنت مع إطلاق نموذج القرار Jev.",
   "link": "https://en.wikipedia.org/wiki/Jev_(AI_model)"
+ },
+ {
+  "date": "2026-09-28",
+  "type": "acquisition",
+  "org": "AMD · World Labs",
+  "region": "us",
+  "title_en": "AMD buys World Labs for $8.2 billion",
+  "title_ar": "AMD تستحوذ على World Labs مقابل 8.2 مليار دولار",
+  "summary_en": "An all-stock deal valued at about $8.2 billion for Fei-Fei Li's AI research lab. AMD announced its completion on 16 November 2026, with Li joining as executive vice president and chief scientist.",
+  "summary_ar": "صفقة بالأسهم بقيمة تقارب 8.2 مليار دولار لمختبر أبحاث الذكاء الاصطناعي الذي تقوده فاي فاي لي. وأعلنت AMD إتمامها في 16 نوفمبر 2026، مع انضمام لي نائبةً تنفيذية للرئيس وكبيرة للعلماء.",
+  "link": "https://ir.amd.com/news-events/press-releases/detail/1299/amd-to-acquire-world-labs-to-advance-the-future-of-ai-compute",
+  "amount": 8200000000.0,
+  "currency": "USD"
  },
  {
   "date": "2026-10-08",

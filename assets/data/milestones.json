@@ -3137,6 +3137,17 @@
   "summary_ar": "الذكاء الاصطناعي التوليدي يصمّم جينومات عاثيات جديدة تُستخدم ضد بكتيريا تقاوم العاثيات الطبيعية."
  },
  {
+  "date": "2026-08-12",
+  "category": "models",
+  "impact": 3,
+  "org": "SpaceXAI",
+  "title_en": "Grok 4.6 targets long-running agents",
+  "title_ar": "Grok 4.6 يركز على الوكلاء ذوي المهام الطويلة",
+  "summary_en": "An update to Grok 4.5 focused on agents that work for long stretches, available in Cursor, Grok Build and the API. The company says it matches GPT-5.6 Sol on the Artificial Analysis Intelligence Index.",
+  "summary_ar": "تحديث لـGrok 4.5 يركز على الوكلاء الذين يعملون لفترات طويلة، ومتاح في Cursor وGrok Build والواجهة البرمجية. وتقول الشركة إنه يعادل GPT-5.6 Sol في مؤشر Artificial Analysis للذكاء.",
+  "link": "https://spacexsi.com/news/grok-4-6"
+ },
+ {
   "date": "2026-09-01",
   "category": "models",
   "impact": 3,
@@ -3212,6 +3223,17 @@
   "summary_en": "TypeSafe AI releases Jev, a “System One” model that returns a choice with calibrated probabilities instead of generating text, answering in 70–500 ms at a fraction of an LLM's cost.",
   "summary_ar": "TypeSafe AI تطلق Jev، نموذجًا من فئة «النظام الأول» يعيد قرارًا مع احتمالات معايَرة بدل توليد النص، ويجيب خلال 70–500 جزء من الثانية بجزء بسيط من كلفة النماذج اللغوية الكبيرة.",
   "link": "https://en.wikipedia.org/wiki/Jev_(AI_model)"
+ },
+ {
+  "date": "2026-09-21",
+  "category": "models",
+  "impact": 3,
+  "org": "SpaceXAI",
+  "title_en": "Grok 4.7, built on a larger base model",
+  "title_ar": "Grok 4.7 مبني على نموذج أساس أكبر",
+  "summary_en": "Grok 4.7 uses a new, larger base model and a longer reinforcement-learning run. The company claims it is twice as fast as comparable models at half the price, starting at $2 per million input tokens and $6 per million output tokens.",
+  "summary_ar": "يعتمد Grok 4.7 على نموذج أساس جديد أكبر وتدريب أطول بالتعلم المعزز. وتقول الشركة إنه أسرع بمرتين من النماذج المماثلة وبنصف سعرها، بدءًا من دولارين لكل مليون رمز إدخال و6 دولارات لكل مليون رمز إخراج.",
+  "link": "https://spacexsi.com/news/grok-4-7"
  },
  {
   "date": "2026-09-22",
@@ -4055,6 +4077,17 @@
   "link": "https://openai.com/index/voyager/"
  },
  {
+  "date": "2026-12-21",
+  "category": "policy",
+  "impact": 4,
+  "org": "US",
+  "title_en": "US Congress passes bill barring top AI chip sales to China",
+  "title_ar": "الكونغرس الأمريكي يقر قانونًا يحظر بيع أقوى رقائق الذكاء الاصطناعي للصين",
+  "summary_en": "The Export Controls Modernization Act bans licences for advanced AI processors to China and other countries of concern, and requires exported data-centre chips to carry location checks within a year. President Trump said he would not sign it but would let it become law.",
+  "summary_ar": "يحظر قانون تحديث ضوابط التصدير منح تراخيص لتصدير معالجات الذكاء الاصطناعي المتقدمة إلى الصين ودول أخرى مثيرة للقلق، ويُلزم بتزويد رقائق مراكز البيانات المصدّرة بآلية للتحقق من موقعها خلال عام. وقال الرئيس ترامب إنه لن يوقّعه لكنه سيسمح بأن يصبح قانونًا.",
+  "link": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
+ },
+ {
   "date": "2026-12-22",
   "category": "models",
   "impact": 3,
@@ -4086,5 +4119,27 @@
   "summary_en": "In an SEC filing, Alphabet said an attacker broke into a cloud testing environment on 24 and 25 December and copied code from versions of Gemini 4 Hydrogen and Carbon. It reports no signs of access to customer, user or training data. The filing does not mention model weights.",
   "summary_ar": "أفادت Alphabet في إفصاح لهيئة الأوراق المالية الأمريكية بأن مهاجمًا اخترق بيئة اختبار سحابية يومي 24 و25 ديسمبر ونسخ شيفرة من إصدارات Gemini 4 Hydrogen وCarbon. وتقول إنه لا مؤشرات على الوصول إلى بيانات العملاء أو المستخدمين أو التدريب. ولا يذكر الإفصاح أوزان النماذج.",
   "link": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
+ },
+ {
+  "date": "2026-12-31",
+  "category": "models",
+  "impact": 4,
+  "org": "SpaceXSI",
+  "title_en": "Grok 5 opens in beta",
+  "title_ar": "Grok 5 يتاح في نسخة تجريبية",
+  "summary_en": "The former xAI, now SpaceXSI, opened its new flagship to beta applicants. It describes a 1.8-trillion-parameter looped transformer and claims it beats all publicly available models on its own SpaceX and Tesla engineering tests, which outsiders cannot check.",
+  "summary_ar": "أتاحت SpaceXSI، المعروفة سابقًا باسم xAI، نموذجها الرائد الجديد للمتقدمين إلى النسخة التجريبية. وتصفه بأنه محوّل حلقي يضم 1.8 تريليون معامل، وتقول إنه يتفوق على جميع النماذج المتاحة للعموم في اختبارات هندسية داخلية لدى SpaceX وTesla لا يمكن لجهات خارجية التحقق منها.",
+  "link": "https://spacexsi.com/news/grok-5"
+ },
+ {
+  "date": "2026-12-31",
+  "category": "models",
+  "impact": 3,
+  "org": "River AI",
+  "title_en": "River AI releases River-1-Base open weights",
+  "title_ar": "River AI تطلق أوزان River-1-Base المفتوحة",
+  "summary_en": "A base model with 2.66 trillion parameters (52.8B active), from the startup led by xAI co-founder Igor Babuschkin. River says four people built it in about 60 days, and estimates the training run at about $7.5 million.",
+  "summary_ar": "نموذج أساس يضم 2.66 تريليون معامل (52.8 مليارًا نشطة) من الشركة الناشئة التي يقودها إيغور بابوشكين، الشريك المؤسس لـxAI. وتقول River إن أربعة أشخاص بنوه في نحو 60 يومًا، وتقدّر كلفة التدريب بنحو 7.5 مليون دولار.",
+  "link": "https://river.ai/river-1-base"
  }
 ]
